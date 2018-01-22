@@ -1,0 +1,1 @@
+- [LCD 16x2 Librería](http://www.circuitbasics.com/raspberry-pi-i2c-lcd-set-up-and-programming/)
